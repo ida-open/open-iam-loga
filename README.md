@@ -12,7 +12,7 @@ Hinweis: Die repo-lokale Source Precedence in harness/README.md führt die Proje
 ## Was ist Open IAM P&I LOGA Adapter?
 
 Open IAM P&I LOGA Adapter ist eine geplante, eigenständig veröffentlichbare Erweiterung für
-[Open IAM](https://github.com/pt9912/open-iam). Sie bindet [P&I LOGA](https://www.pi-ag.com/)
+[Open IAM](https://github.com/ida-open/open-iam). Sie bindet [P&I LOGA](https://www.pi-ag.com/)
 als führende Identitätsquelle über einen noch zu bestätigenden Scout-Webservice an.
 
 Ziel ist die automatisierte Übernahme von Personalbeständen für den Identitätslebenszyklus, ohne manuelle

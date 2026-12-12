@@ -39,7 +39,7 @@ werden.
 
 Externe Bezugsgrundlagen (Versionsstände vor Freigabe festzulegen):
 
-- Open IAM: <https://github.com/pt9912/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
+- Open IAM: <https://github.com/ida-open/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
 - P&I Produktübersicht: <https://www.pi-ag.com/okosystem>.
 - Scout-Ausgabeformate: <https://www.ekom21.de/loesungen/p-i-logaall-in/>.
 

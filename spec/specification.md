@@ -278,7 +278,7 @@ Kernframeworks abzugleichen. Keine Personalwerte oder Geheimnisse in Attributen;
 
 Quellen:
 
-- <https://github.com/pt9912/open-iam/blob/main/spec/specification.md>
+- <https://github.com/ida-open/open-iam/blob/main/spec/specification.md>
 
 - <https://www.pi-ag.com/okosystem>
 - <https://www.ekom21.de/loesungen/p-i-logaall-in/>
